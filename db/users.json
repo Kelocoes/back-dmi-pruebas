@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "username": "jdoe",
+        "password": "password123",
+        "email": "jdoe@example.com",
+        "role": "admin",
+        "name": "John",
+        "lastname": "Doe"
+    },
+    {
+        "id": 2,
+        "username": "asmith",
+        "password": "securepass456",
+        "email": "asmith@example.com",
+        "role": "user",
+        "name": "Alice",
+        "lastname": "Smith"
+    },
+    {
+        "id": 3,
+        "username": "bgarcia",
+        "password": "mypassword789",
+        "email": "bgarcia@example.com",
+        "role": "user",
+        "name": "Bob",
+        "lastname": "Garcia"
+    },
+    {
+        "id": 4,
+        "username": "cmartinez",
+        "password": "pass321",
+        "email": "cmartinez@example.com",
+        "role": "admin",
+        "name": "Carla",
+        "lastname": "Martinez"
+    }
+]

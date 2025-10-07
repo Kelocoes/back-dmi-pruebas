@@ -1,0 +1,253 @@
+[
+    {
+        "id": 1,
+        "title": "Updated Title",
+        "director": "Christopher Nolan",
+        "year": 2010,
+        "genre": "Sci-Fi",
+        "comments": [
+            {
+                "id": 1,
+                "username": "jdoe",
+                "comment": "Mind-bending and visually stunning!",
+                "createdAt": "2024-06-01T10:00:00Z"
+            },
+            {
+                "id": 2,
+                "username": "asmith",
+                "comment": "A masterpiece of modern cinema.",
+                "createdAt": "2024-06-02T12:30:00Z"
+            },
+            {
+                "id": 3,
+                "username": "jdoe",
+                "comment": "Great movie!",
+                "createdAt": "2025-10-07T03:49:34.069Z"
+            },
+            {
+                "id": 4,
+                "username": "jdoe",
+                "comment": "Great movie!",
+                "createdAt": "2025-10-07T03:49:36.651Z"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "title": "The Godfather",
+        "director": "Francis Ford Coppola",
+        "year": 1972,
+        "genre": "Crime",
+        "comments": [
+            {
+                "id": 3,
+                "username": "bgarcia",
+                "comment": "Classic! Every scene is iconic.",
+                "createdAt": "2024-06-03T09:15:00Z"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "title": "Pulp Fiction",
+        "director": "Quentin Tarantino",
+        "year": 1994,
+        "genre": "Crime",
+        "comments": [
+            {
+                "id": 4,
+                "username": "cmartinez",
+                "comment": "Brilliant storytelling and dialogue.",
+                "createdAt": "2024-06-04T14:45:00Z"
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "title": "The Shawshank Redemption",
+        "director": "Frank Darabont",
+        "year": 1994,
+        "genre": "Drama",
+        "comments": [
+            {
+                "id": 5,
+                "username": "jdoe",
+                "comment": "Inspirational and moving.",
+                "createdAt": "2024-06-05T16:20:00Z"
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "title": "The Dark Knight",
+        "director": "Christopher Nolan",
+        "year": 2008,
+        "genre": "Action",
+        "comments": [
+            {
+                "id": 6,
+                "username": "asmith",
+                "comment": "Heath Ledger's Joker is unforgettable.",
+                "createdAt": "2024-06-06T11:10:00Z"
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "title": "Forrest Gump",
+        "director": "Robert Zemeckis",
+        "year": 1994,
+        "genre": "Drama",
+        "comments": [
+            {
+                "id": 7,
+                "username": "bgarcia",
+                "comment": "Heartwarming and funny.",
+                "createdAt": "2024-06-07T13:00:00Z"
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "title": "Fight Club",
+        "director": "David Fincher",
+        "year": 1999,
+        "genre": "Drama",
+        "comments": [
+            {
+                "id": 8,
+                "username": "cmartinez",
+                "comment": "A cult classic with a twist.",
+                "createdAt": "2024-06-08T17:30:00Z"
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "title": "Interstellar",
+        "director": "Christopher Nolan",
+        "year": 2014,
+        "genre": "Sci-Fi",
+        "comments": [
+            {
+                "id": 9,
+                "username": "jdoe",
+                "comment": "Epic and emotional journey through space.",
+                "createdAt": "2024-06-09T15:45:00Z"
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "title": "The Matrix",
+        "director": "The Wachowskis",
+        "year": 1999,
+        "genre": "Sci-Fi",
+        "comments": [
+            {
+                "id": 10,
+                "username": "asmith",
+                "comment": "Changed the way we see reality.",
+                "createdAt": "2024-06-10T18:00:00Z"
+            }
+        ]
+    },
+    {
+        "id": 10,
+        "title": "Gladiator",
+        "director": "Ridley Scott",
+        "year": 2000,
+        "genre": "Action",
+        "comments": [
+            {
+                "id": 11,
+                "username": "bgarcia",
+                "comment": "Epic battles and great acting.",
+                "createdAt": "2024-06-11T19:20:00Z"
+            }
+        ]
+    },
+    {
+        "id": 11,
+        "title": "Titanic",
+        "director": "James Cameron",
+        "year": 1997,
+        "genre": "Romance",
+        "comments": [
+            {
+                "id": 12,
+                "username": "cmartinez",
+                "comment": "A tragic love story.",
+                "createdAt": "2024-06-12T20:10:00Z"
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "title": "Jurassic Park",
+        "director": "Steven Spielberg",
+        "year": 1993,
+        "genre": "Adventure",
+        "comments": [
+            {
+                "id": 13,
+                "username": "jdoe",
+                "comment": "Dinosaurs brought to life!",
+                "createdAt": "2024-06-13T21:00:00Z"
+            }
+        ]
+    },
+    {
+        "id": 13,
+        "title": "The Lion King",
+        "director": "Roger Allers, Rob Minkoff",
+        "year": 1994,
+        "genre": "Animation",
+        "comments": [
+            {
+                "id": 14,
+                "username": "asmith",
+                "comment": "A timeless animated classic.",
+                "createdAt": "2024-06-14T22:30:00Z"
+            }
+        ]
+    },
+    {
+        "id": 14,
+        "title": "Saving Private Ryan",
+        "director": "Steven Spielberg",
+        "year": 1998,
+        "genre": "War",
+        "comments": [
+            {
+                "id": 15,
+                "username": "bgarcia",
+                "comment": "Intense and realistic war scenes.",
+                "createdAt": "2024-06-15T23:15:00Z"
+            }
+        ]
+    },
+    {
+        "id": 15,
+        "title": "The Silence of the Lambs",
+        "director": "Jonathan Demme",
+        "year": 1991,
+        "genre": "Thriller",
+        "comments": [
+            {
+                "id": 16,
+                "username": "cmartinez",
+                "comment": "Chilling and suspenseful.",
+                "createdAt": "2024-06-16T08:45:00Z"
+            }
+        ]
+    },
+    {
+        "id": 16,
+        "title": "New Movie",
+        "director": "Director Name",
+        "year": 2025,
+        "genre": "Drama",
+        "comments": []
+    }
+]
